@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T16:00:01.818976+08:00",
-  "date": "2026-11-27",
+  "generated_at": "2026-11-30T16:00:03.126904+08:00",
+  "date": "2026-11-30",
   "sections": {
     "signals": {
       "available": false,
@@ -130,6 +130,22 @@
           "attribution": "跌停封板"
         },
         {
+          "date": "20261128",
+          "ts_code": "688172.SH",
+          "name": "燕东微",
+          "pct_chg": 20.01,
+          "vol_ratio": 3.53,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20261129",
+          "ts_code": "688172.SH",
+          "name": "燕东微",
+          "pct_chg": 20.01,
+          "vol_ratio": 3.53,
+          "attribution": "涨停封板"
+        },
+        {
           "date": "20260916",
           "ts_code": "300243.SZ",
           "name": "瑞丰高材",
@@ -152,22 +168,6 @@
           "pct_chg": 20.01,
           "vol_ratio": 6.04,
           "attribution": "✅AI算力,✅国产替代,化工/材料板块联动(47/65只)"
-        },
-        {
-          "date": "20260523",
-          "ts_code": "300243.SZ",
-          "name": "瑞丰高材",
-          "pct_chg": 20.01,
-          "vol_ratio": 6.04,
-          "attribution": "✅AI算力,化工/材料板块联动(47/65只)"
-        },
-        {
-          "date": "20260524",
-          "ts_code": "300243.SZ",
-          "name": "瑞丰高材",
-          "pct_chg": 20.01,
-          "vol_ratio": 6.04,
-          "attribution": "✅AI算力,✅国产替代,化工/材料板块联动(47/65只)"
         }
       ]
     },
@@ -180,7 +180,7 @@
     "alerts": {
       "available": true,
       "total_active": 475,
-      "recent_count": 3,
+      "recent_count": 0,
       "fire": [],
       "high": []
     },
