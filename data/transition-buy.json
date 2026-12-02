@@ -1,393 +1,216 @@
 {
-  "run_at": "2026-12-01T16:30:04.000351+08:00",
-  "total_scanned": 569,
-  "with_data": 569,
-  "b1_signals": 32,
+  "run_at": "2026-12-02T16:30:04.283246+08:00",
+  "total_scanned": 563,
+  "with_data": 563,
+  "b1_signals": 17,
   "stocks": [
     {
       "ts_code": "601188.SH",
       "name": "龙江交通",
-      "close": 3.83,
-      "white_line": 4.31,
-      "bbi": 3.78,
-      "ratio_pct": 14.07,
+      "close": 3.61,
+      "white_line": 4.3,
+      "bbi": 3.79,
+      "ratio_pct": 13.68,
       "b1_dates": [
-        "20261201"
+        "20261201",
+        "20261202"
       ],
-      "latest_j": 6.7
+      "latest_j": 6.2
     },
     {
       "ts_code": "001219.SZ",
       "name": "青岛食品",
-      "close": 16.35,
-      "white_line": 19.09,
-      "bbi": 16.99,
-      "ratio_pct": 12.36,
+      "close": 16.98,
+      "white_line": 18.93,
+      "bbi": 16.94,
+      "ratio_pct": 11.74,
       "b1_dates": [
         "20261201"
       ],
-      "latest_j": 9.58
+      "latest_j": 13.4
     },
     {
       "ts_code": "601107.SH",
       "name": "四川成渝",
-      "close": 6.63,
-      "white_line": 7.01,
+      "close": 6.57,
+      "white_line": 6.98,
       "bbi": 6.6,
-      "ratio_pct": 6.11,
+      "ratio_pct": 5.67,
+      "b1_dates": [
+        "20261201",
+        "20261202"
+      ],
+      "latest_j": 7.69
+    },
+    {
+      "ts_code": "601988.SH",
+      "name": "中国银行",
+      "close": 7.26,
+      "white_line": 7.29,
+      "bbi": 6.98,
+      "ratio_pct": 4.44,
       "b1_dates": [
         "20261201"
       ],
-      "latest_j": 12.2
-    },
-    {
-      "ts_code": "300498.SZ",
-      "name": "温氏股份",
-      "close": 16.49,
-      "white_line": 17.06,
-      "bbi": 16.1,
-      "ratio_pct": 5.97,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 13.79
-    },
-    {
-      "ts_code": "600377.SH",
-      "name": "宁沪高速",
-      "close": 14.23,
-      "white_line": 14.31,
-      "bbi": 13.7,
-      "ratio_pct": 4.44,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 30.39
-    },
-    {
-      "ts_code": "600066.SH",
-      "name": "宇通客车",
-      "close": 31.09,
-      "white_line": 31.2,
-      "bbi": 29.98,
-      "ratio_pct": 4.06,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 25.74
-    },
-    {
-      "ts_code": "601825.SH",
-      "name": "沪农商行",
-      "close": 9.62,
-      "white_line": 9.46,
-      "bbi": 9.12,
-      "ratio_pct": 3.82,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 33.6
-    },
-    {
-      "ts_code": "600993.SH",
-      "name": "马应龙",
-      "close": 25.79,
-      "white_line": 25.55,
-      "bbi": 24.62,
-      "ratio_pct": 3.8,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 33.95
+      "latest_j": 30.99
     },
     {
       "ts_code": "601166.SH",
       "name": "兴业银行",
-      "close": 19.75,
-      "white_line": 19.96,
-      "bbi": 19.24,
-      "ratio_pct": 3.72,
+      "close": 19.54,
+      "white_line": 19.97,
+      "bbi": 19.27,
+      "ratio_pct": 3.62,
       "b1_dates": [
-        "20261130"
+        "20261202"
       ],
-      "latest_j": 20.62
-    },
-    {
-      "ts_code": "600028.SH",
-      "name": "中国石化",
-      "close": 5.76,
-      "white_line": 5.81,
-      "bbi": 5.6,
-      "ratio_pct": 3.68,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 34.47
+      "latest_j": 11.39
     },
     {
       "ts_code": "002714.SZ",
       "name": "牧原股份",
-      "close": 42.7,
-      "white_line": 44.31,
+      "close": 42.35,
+      "white_line": 44.19,
       "bbi": 42.81,
-      "ratio_pct": 3.49,
+      "ratio_pct": 3.21,
       "b1_dates": [
-        "20261130"
+        "20261202"
       ],
-      "latest_j": 14.57
-    },
-    {
-      "ts_code": "600941.SH",
-      "name": "中国移动",
-      "close": 104.38,
-      "white_line": 105.12,
-      "bbi": 101.71,
-      "ratio_pct": 3.35,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 25.85
-    },
-    {
-      "ts_code": "600007.SH",
-      "name": "中国国贸",
-      "close": 21.84,
-      "white_line": 21.84,
-      "bbi": 21.14,
-      "ratio_pct": 3.32,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 48.85
-    },
-    {
-      "ts_code": "600011.SH",
-      "name": "华能国际",
-      "close": 7.64,
-      "white_line": 7.71,
-      "bbi": 7.48,
-      "ratio_pct": 3.16,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 28.08
-    },
-    {
-      "ts_code": "000538.SZ",
-      "name": "云南白药",
-      "close": 54.46,
-      "white_line": 55.25,
-      "bbi": 53.66,
-      "ratio_pct": 2.97,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 25.99
+      "latest_j": 10.8
     },
     {
       "ts_code": "002557.SZ",
       "name": "洽洽食品",
-      "close": 19.93,
-      "white_line": 20.04,
-      "bbi": 19.47,
-      "ratio_pct": 2.94,
+      "close": 20.15,
+      "white_line": 20.08,
+      "bbi": 19.51,
+      "ratio_pct": 2.93,
       "b1_dates": [
         "20261201"
       ],
-      "latest_j": 10.9
+      "latest_j": 24.38
     },
     {
       "ts_code": "600350.SH",
       "name": "山东高速",
-      "close": 10.95,
-      "white_line": 11.46,
+      "close": 10.89,
+      "white_line": 11.45,
       "bbi": 11.16,
-      "ratio_pct": 2.7,
+      "ratio_pct": 2.58,
       "b1_dates": [
-        "20261130",
         "20261201"
       ],
-      "latest_j": 1.53
-    },
-    {
-      "ts_code": "600027.SH",
-      "name": "华电国际",
-      "close": 5.11,
-      "white_line": 5.19,
-      "bbi": 5.07,
-      "ratio_pct": 2.47,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 27.87
-    },
-    {
-      "ts_code": "600036.SH",
-      "name": "招商银行",
-      "close": 42.34,
-      "white_line": 43.1,
-      "bbi": 42.12,
-      "ratio_pct": 2.33,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 22.94
-    },
-    {
-      "ts_code": "600012.SH",
-      "name": "皖通高速",
-      "close": 17.71,
-      "white_line": 17.69,
-      "bbi": 17.29,
-      "ratio_pct": 2.28,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 32.76
+      "latest_j": 13.17
     },
     {
       "ts_code": "601019.SH",
       "name": "山东出版",
-      "close": 6.93,
-      "white_line": 7.4,
-      "bbi": 7.24,
-      "ratio_pct": 2.23,
+      "close": 6.85,
+      "white_line": 7.37,
+      "bbi": 7.23,
+      "ratio_pct": 1.99,
       "b1_dates": [
-        "20261201"
+        "20261201",
+        "20261202"
       ],
-      "latest_j": 12.78
-    },
-    {
-      "ts_code": "600795.SH",
-      "name": "国电电力",
-      "close": 5.46,
-      "white_line": 5.43,
-      "bbi": 5.32,
-      "ratio_pct": 2.04,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 36.79
+      "latest_j": 5.88
     },
     {
       "ts_code": "600004.SH",
       "name": "白云机场",
-      "close": 7.96,
-      "white_line": 8.15,
+      "close": 7.84,
+      "white_line": 8.14,
       "bbi": 7.99,
-      "ratio_pct": 2.02,
+      "ratio_pct": 1.86,
       "b1_dates": [
-        "20261130"
+        "20261202"
       ],
-      "latest_j": 17.3
+      "latest_j": 6.45
     },
     {
-      "ts_code": "000429.SZ",
-      "name": "粤高速Ａ",
-      "close": 13.83,
-      "white_line": 13.86,
-      "bbi": 13.63,
-      "ratio_pct": 1.71,
+      "ts_code": "603998.SH",
+      "name": "方盛制药",
+      "close": 10.19,
+      "white_line": 10.49,
+      "bbi": 10.34,
+      "ratio_pct": 1.49,
       "b1_dates": [
-        "20261130"
+        "20261202"
       ],
-      "latest_j": 26.86
-    },
-    {
-      "ts_code": "603288.SH",
-      "name": "海天味业",
-      "close": 35.41,
-      "white_line": 35.62,
-      "bbi": 35.12,
-      "ratio_pct": 1.44,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 26.22
-    },
-    {
-      "ts_code": "600678.SH",
-      "name": "ST金顶",
-      "close": 5.48,
-      "white_line": 5.86,
-      "bbi": 5.78,
-      "ratio_pct": 1.38,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 17.91
+      "latest_j": 7.6
     },
     {
       "ts_code": "600750.SH",
       "name": "华润江中",
-      "close": 23.33,
-      "white_line": 23.78,
-      "bbi": 23.46,
-      "ratio_pct": 1.37,
+      "close": 23.1,
+      "white_line": 23.81,
+      "bbi": 23.47,
+      "ratio_pct": 1.46,
       "b1_dates": [
-        "20261201"
+        "20261201",
+        "20261202"
       ],
-      "latest_j": 7.98
+      "latest_j": 8.26
     },
     {
-      "ts_code": "600741.SH",
-      "name": "华域汽车",
-      "close": 15.7,
-      "white_line": 16.18,
-      "bbi": 15.97,
-      "ratio_pct": 1.28,
+      "ts_code": "600050.SH",
+      "name": "中国联通",
+      "close": 4.36,
+      "white_line": 4.44,
+      "bbi": 4.38,
+      "ratio_pct": 1.45,
       "b1_dates": [
-        "20261130"
+        "20261202"
       ],
-      "latest_j": 28.62
+      "latest_j": 5.85
+    },
+    {
+      "ts_code": "603899.SH",
+      "name": "晨光股份",
+      "close": 22.0,
+      "white_line": 22.77,
+      "bbi": 22.55,
+      "ratio_pct": 1.0,
+      "b1_dates": [
+        "20261202"
+      ],
+      "latest_j": 8.96
     },
     {
       "ts_code": "601006.SH",
       "name": "大秦铁路",
-      "close": 4.76,
-      "white_line": 4.92,
+      "close": 4.72,
+      "white_line": 4.91,
       "bbi": 4.87,
-      "ratio_pct": 0.95,
+      "ratio_pct": 0.85,
       "b1_dates": [
-        "20261130"
+        "20261202"
       ],
-      "latest_j": 16.88
+      "latest_j": 9.18
     },
     {
-      "ts_code": "000088.SZ",
-      "name": "盐 田 港",
-      "close": 4.56,
-      "white_line": 4.6,
-      "bbi": 4.56,
-      "ratio_pct": 0.91,
+      "ts_code": "600039.SH",
+      "name": "四川路桥",
+      "close": 8.3,
+      "white_line": 8.76,
+      "bbi": 8.73,
+      "ratio_pct": 0.38,
       "b1_dates": [
-        "20261130"
+        "20261202"
       ],
-      "latest_j": 34.92
+      "latest_j": 5.6
     },
     {
-      "ts_code": "600548.SH",
-      "name": "深高速",
-      "close": 8.36,
-      "white_line": 8.59,
-      "bbi": 8.51,
-      "ratio_pct": 0.9,
+      "ts_code": "000089.SZ",
+      "name": "深圳机场",
+      "close": 6.37,
+      "white_line": 6.61,
+      "bbi": 6.59,
+      "ratio_pct": 0.3,
       "b1_dates": [
-        "20261130"
+        "20261202"
       ],
-      "latest_j": 16.65
-    },
-    {
-      "ts_code": "601963.SH",
-      "name": "重庆银行",
-      "close": 10.75,
-      "white_line": 11.07,
-      "bbi": 11.05,
-      "ratio_pct": 0.19,
-      "b1_dates": [
-        "20261130"
-      ],
-      "latest_j": 15.95
+      "latest_j": 12.65
     }
   ]
 }
