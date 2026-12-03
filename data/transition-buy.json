@@ -1,216 +1,416 @@
 {
-  "run_at": "2026-12-02T16:30:04.283246+08:00",
-  "total_scanned": 563,
-  "with_data": 563,
-  "b1_signals": 17,
+  "run_at": "2026-12-03T16:30:03.756784+08:00",
+  "total_scanned": 575,
+  "with_data": 575,
+  "b1_signals": 33,
   "stocks": [
+    {
+      "ts_code": "600715.SH",
+      "name": "文投控股",
+      "close": 2.48,
+      "white_line": 2.85,
+      "bbi": 2.44,
+      "ratio_pct": 17.06,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 9.81
+    },
     {
       "ts_code": "601188.SH",
       "name": "龙江交通",
-      "close": 3.61,
-      "white_line": 4.3,
-      "bbi": 3.79,
-      "ratio_pct": 13.68,
+      "close": 3.64,
+      "white_line": 4.27,
+      "bbi": 3.77,
+      "ratio_pct": 13.22,
       "b1_dates": [
-        "20261201",
         "20261202"
       ],
-      "latest_j": 6.2
+      "latest_j": 13.49
     },
     {
       "ts_code": "001219.SZ",
       "name": "青岛食品",
-      "close": 16.98,
-      "white_line": 18.93,
-      "bbi": 16.94,
-      "ratio_pct": 11.74,
+      "close": 16.66,
+      "white_line": 18.75,
+      "bbi": 16.9,
+      "ratio_pct": 10.98,
       "b1_dates": [
-        "20261201"
+        "20261203"
       ],
-      "latest_j": 13.4
+      "latest_j": 10.79
+    },
+    {
+      "ts_code": "600801.SH",
+      "name": "华新建材",
+      "close": 25.55,
+      "white_line": 26.53,
+      "bbi": 24.9,
+      "ratio_pct": 6.56,
+      "b1_dates": [
+        "20261202"
+      ],
+      "latest_j": 22.38
+    },
+    {
+      "ts_code": "000819.SZ",
+      "name": "岳阳兴长",
+      "close": 12.32,
+      "white_line": 13.27,
+      "bbi": 12.6,
+      "ratio_pct": 5.31,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 10.81
     },
     {
       "ts_code": "601107.SH",
       "name": "四川成渝",
-      "close": 6.57,
-      "white_line": 6.98,
+      "close": 6.47,
+      "white_line": 6.94,
       "bbi": 6.6,
-      "ratio_pct": 5.67,
+      "ratio_pct": 5.18,
       "b1_dates": [
-        "20261201",
-        "20261202"
+        "20261202",
+        "20261203"
       ],
-      "latest_j": 7.69
+      "latest_j": 4.33
     },
     {
-      "ts_code": "601988.SH",
-      "name": "中国银行",
-      "close": 7.26,
-      "white_line": 7.29,
-      "bbi": 6.98,
-      "ratio_pct": 4.44,
+      "ts_code": "002966.SZ",
+      "name": "苏州银行",
+      "close": 9.57,
+      "white_line": 9.86,
+      "bbi": 9.48,
+      "ratio_pct": 3.97,
       "b1_dates": [
-        "20261201"
+        "20261203"
       ],
-      "latest_j": 30.99
+      "latest_j": 11.32
+    },
+    {
+      "ts_code": "601998.SH",
+      "name": "中信银行",
+      "close": 9.23,
+      "white_line": 9.45,
+      "bbi": 9.11,
+      "ratio_pct": 3.63,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 7.02
+    },
+    {
+      "ts_code": "000333.SZ",
+      "name": "美的集团",
+      "close": 90.33,
+      "white_line": 92.32,
+      "bbi": 89.1,
+      "ratio_pct": 3.62,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 6.87
     },
     {
       "ts_code": "601166.SH",
       "name": "兴业银行",
-      "close": 19.54,
-      "white_line": 19.97,
-      "bbi": 19.27,
-      "ratio_pct": 3.62,
+      "close": 19.55,
+      "white_line": 19.96,
+      "bbi": 19.29,
+      "ratio_pct": 3.48,
+      "b1_dates": [
+        "20261202",
+        "20261203"
+      ],
+      "latest_j": 11.0
+    },
+    {
+      "ts_code": "603317.SH",
+      "name": "天味食品",
+      "close": 14.1,
+      "white_line": 14.17,
+      "bbi": 13.73,
+      "ratio_pct": 3.19,
       "b1_dates": [
         "20261202"
       ],
-      "latest_j": 11.39
+      "latest_j": 32.8
     },
     {
       "ts_code": "002714.SZ",
       "name": "牧原股份",
-      "close": 42.35,
-      "white_line": 44.19,
-      "bbi": 42.81,
-      "ratio_pct": 3.21,
+      "close": 42.22,
+      "white_line": 44.05,
+      "bbi": 42.79,
+      "ratio_pct": 2.95,
       "b1_dates": [
-        "20261202"
+        "20261202",
+        "20261203"
       ],
-      "latest_j": 10.8
+      "latest_j": 8.21
     },
     {
-      "ts_code": "002557.SZ",
-      "name": "洽洽食品",
-      "close": 20.15,
-      "white_line": 20.08,
-      "bbi": 19.51,
-      "ratio_pct": 2.93,
+      "ts_code": "601816.SH",
+      "name": "京沪高铁",
+      "close": 5.16,
+      "white_line": 5.32,
+      "bbi": 5.17,
+      "ratio_pct": 2.82,
       "b1_dates": [
-        "20261201"
+        "20261203"
       ],
-      "latest_j": 24.38
+      "latest_j": 11.21
+    },
+    {
+      "ts_code": "601088.SH",
+      "name": "中国神华",
+      "close": 49.53,
+      "white_line": 50.73,
+      "bbi": 49.35,
+      "ratio_pct": 2.78,
+      "b1_dates": [
+        "20261202",
+        "20261203"
+      ],
+      "latest_j": 12.17
+    },
+    {
+      "ts_code": "002233.SZ",
+      "name": "塔牌集团",
+      "close": 7.57,
+      "white_line": 7.8,
+      "bbi": 7.61,
+      "ratio_pct": 2.58,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 7.22
+    },
+    {
+      "ts_code": "002223.SZ",
+      "name": "鱼跃医疗",
+      "close": 27.76,
+      "white_line": 28.3,
+      "bbi": 27.62,
+      "ratio_pct": 2.47,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 10.68
+    },
+    {
+      "ts_code": "300015.SZ",
+      "name": "爱尔眼科",
+      "close": 8.53,
+      "white_line": 8.82,
+      "bbi": 8.62,
+      "ratio_pct": 2.37,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 6.35
     },
     {
       "ts_code": "600350.SH",
       "name": "山东高速",
-      "close": 10.89,
-      "white_line": 11.45,
+      "close": 10.61,
+      "white_line": 11.42,
       "bbi": 11.16,
-      "ratio_pct": 2.58,
+      "ratio_pct": 2.34,
       "b1_dates": [
-        "20261201"
+        "20261203"
       ],
-      "latest_j": 13.17
-    },
-    {
-      "ts_code": "601019.SH",
-      "name": "山东出版",
-      "close": 6.85,
-      "white_line": 7.37,
-      "bbi": 7.23,
-      "ratio_pct": 1.99,
-      "b1_dates": [
-        "20261201",
-        "20261202"
-      ],
-      "latest_j": 5.88
+      "latest_j": 7.71
     },
     {
       "ts_code": "600004.SH",
       "name": "白云机场",
-      "close": 7.84,
-      "white_line": 8.14,
+      "close": 7.88,
+      "white_line": 8.13,
       "bbi": 7.99,
-      "ratio_pct": 1.86,
+      "ratio_pct": 1.71,
+      "b1_dates": [
+        "20261202",
+        "20261203"
+      ],
+      "latest_j": 10.2
+    },
+    {
+      "ts_code": "601333.SH",
+      "name": "广深铁路",
+      "close": 3.15,
+      "white_line": 3.21,
+      "bbi": 3.16,
+      "ratio_pct": 1.71,
       "b1_dates": [
         "20261202"
       ],
-      "latest_j": 6.45
+      "latest_j": 32.69
+    },
+    {
+      "ts_code": "601019.SH",
+      "name": "山东出版",
+      "close": 6.82,
+      "white_line": 7.34,
+      "bbi": 7.22,
+      "ratio_pct": 1.68,
+      "b1_dates": [
+        "20261202",
+        "20261203"
+      ],
+      "latest_j": 3.55
     },
     {
       "ts_code": "603998.SH",
       "name": "方盛制药",
-      "close": 10.19,
+      "close": 10.24,
       "white_line": 10.49,
       "bbi": 10.34,
-      "ratio_pct": 1.49,
+      "ratio_pct": 1.44,
       "b1_dates": [
-        "20261202"
+        "20261202",
+        "20261203"
       ],
-      "latest_j": 7.6
+      "latest_j": 9.09
     },
     {
       "ts_code": "600750.SH",
       "name": "华润江中",
-      "close": 23.1,
+      "close": 22.93,
       "white_line": 23.81,
-      "bbi": 23.47,
-      "ratio_pct": 1.46,
+      "bbi": 23.48,
+      "ratio_pct": 1.43,
       "b1_dates": [
-        "20261201",
-        "20261202"
+        "20261202",
+        "20261203"
       ],
-      "latest_j": 8.26
+      "latest_j": 4.35
     },
     {
       "ts_code": "600050.SH",
       "name": "中国联通",
-      "close": 4.36,
+      "close": 4.37,
       "white_line": 4.44,
       "bbi": 4.38,
-      "ratio_pct": 1.45,
+      "ratio_pct": 1.35,
       "b1_dates": [
         "20261202"
       ],
-      "latest_j": 5.85
+      "latest_j": 15.56
+    },
+    {
+      "ts_code": "600660.SH",
+      "name": "福耀玻璃",
+      "close": 53.68,
+      "white_line": 56.06,
+      "bbi": 55.31,
+      "ratio_pct": 1.35,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 6.19
+    },
+    {
+      "ts_code": "601518.SH",
+      "name": "吉林高速",
+      "close": 2.83,
+      "white_line": 2.91,
+      "bbi": 2.88,
+      "ratio_pct": 1.08,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 10.52
     },
     {
       "ts_code": "603899.SH",
       "name": "晨光股份",
-      "close": 22.0,
-      "white_line": 22.77,
+      "close": 22.36,
+      "white_line": 22.73,
       "bbi": 22.55,
-      "ratio_pct": 1.0,
+      "ratio_pct": 0.82,
       "b1_dates": [
         "20261202"
       ],
-      "latest_j": 8.96
+      "latest_j": 26.77
     },
     {
       "ts_code": "601006.SH",
       "name": "大秦铁路",
-      "close": 4.72,
-      "white_line": 4.91,
-      "bbi": 4.87,
-      "ratio_pct": 0.85,
+      "close": 4.69,
+      "white_line": 4.9,
+      "bbi": 4.86,
+      "ratio_pct": 0.69,
+      "b1_dates": [
+        "20261202",
+        "20261203"
+      ],
+      "latest_j": 3.79
+    },
+    {
+      "ts_code": "600585.SH",
+      "name": "海螺水泥",
+      "close": 17.53,
+      "white_line": 18.03,
+      "bbi": 17.91,
+      "ratio_pct": 0.68,
       "b1_dates": [
         "20261202"
       ],
-      "latest_j": 9.18
+      "latest_j": 22.22
+    },
+    {
+      "ts_code": "600741.SH",
+      "name": "华域汽车",
+      "close": 15.03,
+      "white_line": 16.03,
+      "bbi": 15.94,
+      "ratio_pct": 0.6,
+      "b1_dates": [
+        "20261202",
+        "20261203"
+      ],
+      "latest_j": 5.1
+    },
+    {
+      "ts_code": "600548.SH",
+      "name": "深高速",
+      "close": 8.23,
+      "white_line": 8.54,
+      "bbi": 8.5,
+      "ratio_pct": 0.48,
+      "b1_dates": [
+        "20261203"
+      ],
+      "latest_j": 4.6
     },
     {
       "ts_code": "600039.SH",
       "name": "四川路桥",
-      "close": 8.3,
-      "white_line": 8.76,
-      "bbi": 8.73,
-      "ratio_pct": 0.38,
+      "close": 8.2,
+      "white_line": 8.73,
+      "bbi": 8.71,
+      "ratio_pct": 0.25,
       "b1_dates": [
-        "20261202"
+        "20261202",
+        "20261203"
       ],
-      "latest_j": 5.6
+      "latest_j": 7.31
     },
     {
       "ts_code": "000089.SZ",
       "name": "深圳机场",
-      "close": 6.37,
-      "white_line": 6.61,
-      "bbi": 6.59,
-      "ratio_pct": 0.3,
+      "close": 6.31,
+      "white_line": 6.59,
+      "bbi": 6.58,
+      "ratio_pct": 0.12,
       "b1_dates": [
-        "20261202"
+        "20261202",
+        "20261203"
       ],
-      "latest_j": 12.65
+      "latest_j": 3.8
     }
   ]
 }
