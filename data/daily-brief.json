@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:00:04.066818+08:00",
+  "generated_at": "2026-12-04T17:10:10.361279+08:00",
   "date": "2026-12-04",
   "sections": {
     "signals": {
@@ -7,169 +7,8 @@
       "note": "No recent analyst data"
     },
     "anomalies": {
-      "count": 20,
-      "top": [
-        {
-          "date": "20260728",
-          "ts_code": "300067.SZ",
-          "name": "安诺其",
-          "pct_chg": 20.09,
-          "vol_ratio": 3.96,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20260825",
-          "ts_code": "300097.SZ",
-          "name": "智云股份",
-          "pct_chg": 20.05,
-          "vol_ratio": 4.27,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20260724",
-          "ts_code": "300480.SZ",
-          "name": "光力科技",
-          "pct_chg": 20.02,
-          "vol_ratio": 4.22,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20260725",
-          "ts_code": "300480.SZ",
-          "name": "光力科技",
-          "pct_chg": 20.02,
-          "vol_ratio": 4.22,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20260726",
-          "ts_code": "300480.SZ",
-          "name": "光力科技",
-          "pct_chg": 20.02,
-          "vol_ratio": 4.22,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20260518",
-          "ts_code": "688811.SH",
-          "name": "有研复材",
-          "pct_chg": 20.01,
-          "vol_ratio": 1.04,
-          "attribution": "✅国产替代,✅AI算力,化工/材料板块联动(82/108只)"
-        },
-        {
-          "date": "20260517",
-          "ts_code": "688549.SH",
-          "name": "中巨芯-U",
-          "pct_chg": 20.01,
-          "vol_ratio": 3.01,
-          "attribution": "国产替代链,✅AI算力,半导体材料板块联动(25/25只)"
-        },
-        {
-          "date": "20260805",
-          "ts_code": "300209.SZ",
-          "name": "行云科技",
-          "pct_chg": 20.01,
-          "vol_ratio": 9.67,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20261009",
-          "ts_code": "300821.SZ",
-          "name": "东岳硅材",
-          "pct_chg": 20.01,
-          "vol_ratio": 5.56,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20261010",
-          "ts_code": "300821.SZ",
-          "name": "东岳硅材",
-          "pct_chg": 20.01,
-          "vol_ratio": 5.56,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20261011",
-          "ts_code": "300821.SZ",
-          "name": "东岳硅材",
-          "pct_chg": 20.01,
-          "vol_ratio": 5.56,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20260819",
-          "ts_code": "300069.SZ",
-          "name": "金利华电",
-          "pct_chg": 20.01,
-          "vol_ratio": 4.97,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20261112",
-          "ts_code": "688135.SH",
-          "name": "利扬芯片",
-          "pct_chg": 20.01,
-          "vol_ratio": 5.21,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20261124",
-          "ts_code": "300007.SZ",
-          "name": "汉威科技",
-          "pct_chg": 20.01,
-          "vol_ratio": 2.13,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20261015",
-          "ts_code": "301053.SZ",
-          "name": "远信工业",
-          "pct_chg": -20.01,
-          "vol_ratio": 4.95,
-          "attribution": "跌停封板"
-        },
-        {
-          "date": "20261128",
-          "ts_code": "688172.SH",
-          "name": "燕东微",
-          "pct_chg": 20.01,
-          "vol_ratio": 3.53,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20261129",
-          "ts_code": "688172.SH",
-          "name": "燕东微",
-          "pct_chg": 20.01,
-          "vol_ratio": 3.53,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20261130",
-          "ts_code": "688172.SH",
-          "name": "燕东微",
-          "pct_chg": 20.01,
-          "vol_ratio": 3.53,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20260916",
-          "ts_code": "300243.SZ",
-          "name": "瑞丰高材",
-          "pct_chg": 20.01,
-          "vol_ratio": 8.08,
-          "attribution": "涨停封板"
-        },
-        {
-          "date": "20260929",
-          "ts_code": "688685.SH",
-          "name": "迈信林",
-          "pct_chg": 20.01,
-          "vol_ratio": 3.12,
-          "attribution": "涨停封板"
-        }
-      ]
+      "available": false,
+      "error": "database is locked"
     },
     "themes": {
       "available": false
@@ -179,8 +18,8 @@
     },
     "alerts": {
       "available": true,
-      "total_active": 490,
-      "recent_count": 2,
+      "total_active": 495,
+      "recent_count": 3,
       "fire": [],
       "high": []
     },

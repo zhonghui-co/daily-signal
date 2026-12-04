@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-04T16:00:03",
-  "updated_display": "2026-12-04 16:00",
+  "updated": "2026-12-04T16:37:10",
+  "updated_display": "2026-12-04 16:37",
   "summary": {
     "positions_count": 6,
     "active_count": 6,
-    "avg_pnl_pct": 5.58,
+    "avg_pnl_pct": 4.99,
     "triggered_count": 2,
-    "near_stop_count": 2,
+    "near_stop_count": 3,
     "top_alerts": [
       "⚠️ 触发止损！当前价30.38 ≤ 止损位34.55",
       "⚠️ 触发止损！当前价63.46 ≤ 止损位66.30",
-      "⚠️ 白线(1.17)已死叉黄线(1.20)，最后离场时机"
+      "🔶 距黄线仅1.7%，关注"
     ]
   },
   "positions": [
@@ -92,19 +92,20 @@
       "direction": "创新药",
       "entry_date": "2026-08",
       "notes": "",
-      "current_price": 1.24,
+      "current_price": 1.22,
       "white": 1.17,
       "yellow": 1.2,
       "bbi": 1.2,
-      "j": 101.6,
-      "trade_date": "20261203",
+      "j": 94.2,
+      "trade_date": "20261204",
       "stop_loss": null,
       "stop_price": 1.2,
-      "stop_distance_pct": 3.33,
-      "pnl_pct": 22.86,
-      "status": "holding",
-      "action": "持有",
+      "stop_distance_pct": 1.67,
+      "pnl_pct": 20.88,
+      "status": "near_stop",
+      "action": "减仓",
       "alerts": [
+        "🔶 距黄线仅1.7%，关注",
         "⚠️ 白线(1.17)已死叉黄线(1.20)，最后离场时机"
       ]
     },
@@ -116,20 +117,20 @@
       "direction": "创新药",
       "entry_date": "2026-08",
       "notes": "",
-      "current_price": 0.8,
+      "current_price": 0.79,
       "white": 0.79,
       "yellow": 0.81,
       "bbi": 0.81,
-      "j": 79.2,
-      "trade_date": "20261203",
+      "j": 62.8,
+      "trade_date": "20261204",
       "stop_loss": null,
       "stop_price": 0.81,
-      "stop_distance_pct": -1.23,
-      "pnl_pct": 21.93,
+      "stop_distance_pct": -2.47,
+      "pnl_pct": 20.41,
       "status": "near_stop",
       "action": "减仓",
       "alerts": [
-        "🔶 距黄线仅-1.2%，关注",
+        "🔶 距黄线仅-2.5%，关注",
         "⚠️ 白线(0.79)已死叉黄线(0.81)，最后离场时机"
       ]
     },
