@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-21T16:37:09",
-  "updated_display": "2026-12-21 16:37",
+  "updated": "2026-12-22T16:00:03",
+  "updated_display": "2026-12-22 16:00",
   "summary": {
     "positions_count": 6,
     "active_count": 6,
-    "avg_pnl_pct": 6.06,
+    "avg_pnl_pct": 6.51,
     "triggered_count": 3,
-    "near_stop_count": 2,
+    "near_stop_count": 1,
     "top_alerts": [
-      "⚠️ 触发止损！当前价29.48 ≤ 止损位33.09",
-      "⚠️ 触发止损！当前价64.30 ≤ 止损位66.05",
-      "🔶 距止损位仅3.0%，密切关注"
+      "⚠️ 触发止损！当前价29.52 ≤ 止损位32.96",
+      "⚠️ 触发止损！当前价64.20 ≤ 止损位65.96",
+      "🔶 距黄线仅0.0%，关注"
     ]
   },
   "positions": [
@@ -22,20 +22,20 @@
       "direction": "有色",
       "entry_date": "2026-09",
       "notes": "",
-      "current_price": 29.48,
-      "white": 29.71,
-      "yellow": 33.09,
-      "bbi": 33.09,
-      "j": 46.9,
-      "trade_date": "20261218",
+      "current_price": 29.52,
+      "white": 29.69,
+      "yellow": 32.96,
+      "bbi": 32.96,
+      "j": 41.3,
+      "trade_date": "20261221",
       "stop_loss": "BBI",
-      "stop_price": 33.09,
-      "stop_distance_pct": -10.91,
-      "pnl_pct": -38.77,
+      "stop_price": 32.96,
+      "stop_distance_pct": -10.44,
+      "pnl_pct": -38.69,
       "status": "stop_triggered",
       "action": "清仓",
       "alerts": [
-        "⚠️ 触发止损！当前价29.48 ≤ 止损位33.09"
+        "⚠️ 触发止损！当前价29.52 ≤ 止损位32.96"
       ]
     },
     {
@@ -46,20 +46,20 @@
       "direction": "创新药",
       "entry_date": "2026-08",
       "notes": "",
-      "current_price": 64.3,
-      "white": 64.22,
-      "yellow": 66.05,
-      "bbi": 66.05,
-      "j": 32.1,
-      "trade_date": "20261218",
+      "current_price": 64.2,
+      "white": 64.25,
+      "yellow": 65.96,
+      "bbi": 65.96,
+      "j": 26.2,
+      "trade_date": "20261221",
       "stop_loss": "BBI",
-      "stop_price": 66.05,
-      "stop_distance_pct": -2.65,
-      "pnl_pct": 11.45,
+      "stop_price": 65.96,
+      "stop_distance_pct": -2.67,
+      "pnl_pct": 11.28,
       "status": "stop_triggered",
       "action": "清仓",
       "alerts": [
-        "⚠️ 触发止损！当前价64.30 ≤ 止损位66.05"
+        "⚠️ 触发止损！当前价64.20 ≤ 止损位65.96"
       ]
     },
     {
@@ -70,21 +70,19 @@
       "direction": "创新药",
       "entry_date": "2026-08",
       "notes": "",
-      "current_price": 153.5,
-      "white": 149.59,
-      "yellow": 149.09,
-      "bbi": 149.09,
-      "j": 56.7,
-      "trade_date": "20261218",
+      "current_price": 156.68,
+      "white": 149.92,
+      "yellow": 149.29,
+      "bbi": 149.29,
+      "j": 90.3,
+      "trade_date": "20261221",
       "stop_loss": "BBI",
-      "stop_price": 149.09,
-      "stop_distance_pct": 2.96,
-      "pnl_pct": 33.62,
-      "status": "near_stop",
-      "action": "减仓",
-      "alerts": [
-        "🔶 距止损位仅3.0%，密切关注"
-      ]
+      "stop_price": 149.29,
+      "stop_distance_pct": 4.95,
+      "pnl_pct": 36.39,
+      "status": "holding",
+      "action": "持有",
+      "alerts": []
     },
     {
       "code": "513120.SH",
@@ -142,19 +140,19 @@
       "entry_date": "2026-09",
       "notes": "",
       "current_price": 36.65,
-      "white": 35.83,
-      "yellow": 37.15,
-      "bbi": 37.15,
-      "j": 16.1,
-      "trade_date": "20261218",
+      "white": 35.93,
+      "yellow": 37.14,
+      "bbi": 37.14,
+      "j": 24.5,
+      "trade_date": "20261221",
       "stop_loss": "BBI",
-      "stop_price": 37.15,
-      "stop_distance_pct": -1.35,
+      "stop_price": 37.14,
+      "stop_distance_pct": -1.32,
       "pnl_pct": -16.72,
       "status": "stop_triggered",
       "action": "清仓",
       "alerts": [
-        "⚠️ 触发止损！当前价36.65 ≤ 止损位37.15"
+        "⚠️ 触发止损！当前价36.65 ≤ 止损位37.14"
       ]
     }
   ]
