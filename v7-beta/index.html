@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080e1a">
+<title>知行 V7 · 板块资金与买点</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">知</span>
+      <div class="brand-text">
+        <h1>知行 V7</h1>
+        <p class="brand-sub">板块 · 资金 · 买点</p>
+      </div>
+    </div>
+    <div class="daychip" title="数据快照日">
+      <span id="dayLabel">—</span>
+      <small>数据日</small>
+    </div>
+  </header>
+
+  <div id="alert" class="alert hidden" role="alert"></div>
+  <section id="market" class="market" aria-label="双口径大势"></section>
+
+  <nav class="tabs" id="tabs" role="tablist" aria-label="页面切换">
+    <button type="button" class="tab active" data-tab="sector" role="tab" aria-selected="true">板块</button>
+    <button type="button" class="tab" data-tab="stocks" role="tab" aria-selected="false">个股买点</button>
+    <button type="button" class="tab" data-tab="help" role="tab" aria-selected="false">说明</button>
+  </nav>
+
+  <main id="main">
+    <div role="note" style="padding:10px;font-size:13px;line-height:1.6">截至 2026-12-22 · TS 官方行情覆盖 130 个交易日，逐日成分、资金及活跃市值覆盖最近 23 日（11-20 起）。更早历史回补中，标注「部分」的金额仅为有效日合计。</div>
+    <div id="controls"></div>
+    <div id="content"></div>
+  </main>
+
+  <footer id="footer" class="footer"></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
