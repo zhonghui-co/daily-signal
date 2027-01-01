@@ -1,7 +1,7 @@
 {
  "date": "20261231",
  "prev": "20261230",
- "generated": "2026-12-31 18:18",
+ "generated": "2027-01-01 18:19",
  "metric_a": "活跃市值增量 = Σ(10日EMA成交量×OHLC) 今日C-昨日C (亿元)",
  "metric_b": "主力净流入 = (大单买+特大单买)-(大单卖+特大单卖), Tushare moneyflow, 万元→亿元",
  "metric_contrib": "贡献比例 = 板块主力净流入 ÷ 全市场活跃市值增量",
@@ -5046,18 +5046,6 @@
    "rank": 34
   },
   {
-   "code": "801132.SI",
-   "name": "服装家纺",
-   "l1": "纺织服饰",
-   "mf": 0.87,
-   "mf_5d": -0.44,
-   "mf_share": 0.32,
-   "active": 0.03,
-   "active_share": 0.01,
-   "contrib": 0.22,
-   "rank": 35
-  },
-  {
    "code": "801993.SI",
    "name": "旅游及景区",
    "l1": "社会服务",
@@ -5066,6 +5054,18 @@
    "mf_share": 0.32,
    "active": 1.71,
    "active_share": 0.43,
+   "contrib": 0.22,
+   "rank": 35
+  },
+  {
+   "code": "801132.SI",
+   "name": "服装家纺",
+   "l1": "纺织服饰",
+   "mf": 0.87,
+   "mf_5d": -0.44,
+   "mf_share": 0.32,
+   "active": 0.03,
+   "active_share": 0.01,
    "contrib": 0.22,
    "rank": 36
   },
@@ -5082,6 +5082,18 @@
    "rank": 37
   },
   {
+   "code": "801056.SI",
+   "name": "能源金属",
+   "l1": "有色金属",
+   "mf": 0.67,
+   "mf_5d": -1.85,
+   "mf_share": 0.25,
+   "active": 2.2,
+   "active_share": 0.56,
+   "contrib": 0.17,
+   "rank": 38
+  },
+  {
    "code": "801095.SI",
    "name": "乘用车",
    "l1": "汽车",
@@ -5091,7 +5103,7 @@
    "active": 1.15,
    "active_share": 0.29,
    "contrib": 0.17,
-   "rank": 38
+   "rank": 39
   },
   {
    "code": "801995.SI",
@@ -5102,18 +5114,6 @@
    "mf_share": 0.25,
    "active": 0.42,
    "active_share": 0.11,
-   "contrib": 0.17,
-   "rank": 39
-  },
-  {
-   "code": "801056.SI",
-   "name": "能源金属",
-   "l1": "有色金属",
-   "mf": 0.67,
-   "mf_5d": -1.85,
-   "mf_share": 0.25,
-   "active": 2.2,
-   "active_share": 0.56,
    "contrib": 0.17,
    "rank": 40
   },
@@ -5274,18 +5274,6 @@
    "rank": 53
   },
   {
-   "code": "801724.SI",
-   "name": "专业工程",
-   "l1": "建筑装饰",
-   "mf": 0.28,
-   "mf_5d": 2.64,
-   "mf_share": 0.1,
-   "active": 2.05,
-   "active_share": 0.52,
-   "contrib": 0.07,
-   "rank": 54
-  },
-  {
    "code": "801018.SI",
    "name": "动物保健Ⅱ",
    "l1": "农林牧渔",
@@ -5294,6 +5282,18 @@
    "mf_share": 0.1,
    "active": -0.05,
    "active_share": -0.01,
+   "contrib": 0.07,
+   "rank": 54
+  },
+  {
+   "code": "801724.SI",
+   "name": "专业工程",
+   "l1": "建筑装饰",
+   "mf": 0.28,
+   "mf_5d": 2.64,
+   "mf_share": 0.1,
+   "active": 2.05,
+   "active_share": 0.52,
    "contrib": 0.07,
    "rank": 55
   },
@@ -5310,18 +5310,6 @@
    "rank": 56
   },
   {
-   "code": "801178.SI",
-   "name": "物流",
-   "l1": "交通运输",
-   "mf": 0.23,
-   "mf_5d": -0.98,
-   "mf_share": 0.09,
-   "active": 0.94,
-   "active_share": 0.24,
-   "contrib": 0.06,
-   "rank": 57
-  },
-  {
    "code": "801163.SI",
    "name": "燃气Ⅱ",
    "l1": "公用事业",
@@ -5330,6 +5318,18 @@
    "mf_share": 0.09,
    "active": -0.21,
    "active_share": -0.05,
+   "contrib": 0.06,
+   "rank": 57
+  },
+  {
+   "code": "801178.SI",
+   "name": "物流",
+   "l1": "交通运输",
+   "mf": 0.23,
+   "mf_5d": -0.98,
+   "mf_share": 0.09,
+   "active": 0.94,
+   "active_share": 0.24,
    "contrib": 0.06,
    "rank": 58
   },
@@ -5550,18 +5550,6 @@
    "rank": 76
   },
   {
-   "code": "801194.SI",
-   "name": "保险Ⅱ",
-   "l1": "非银金融",
-   "mf": -0.15,
-   "mf_5d": 2.39,
-   "mf_share": -0.06,
-   "active": 2.04,
-   "active_share": 0.52,
-   "contrib": -0.04,
-   "rank": 77
-  },
-  {
    "code": "801141.SI",
    "name": "包装印刷",
    "l1": "轻工制造",
@@ -5570,6 +5558,18 @@
    "mf_share": -0.06,
    "active": -0.32,
    "active_share": -0.08,
+   "contrib": -0.04,
+   "rank": 77
+  },
+  {
+   "code": "801194.SI",
+   "name": "保险Ⅱ",
+   "l1": "非银金融",
+   "mf": -0.15,
+   "mf_5d": 2.39,
+   "mf_share": -0.06,
+   "active": 2.04,
+   "active_share": 0.52,
    "contrib": -0.04,
    "rank": 78
   },
@@ -5754,18 +5754,6 @@
    "rank": 93
   },
   {
-   "code": "801154.SI",
-   "name": "医药商业",
-   "l1": "医药生物",
-   "mf": -0.4,
-   "mf_5d": -3.02,
-   "mf_share": -0.15,
-   "active": -0.63,
-   "active_share": -0.16,
-   "contrib": -0.1,
-   "rank": 94
-  },
-  {
    "code": "801181.SI",
    "name": "房地产开发",
    "l1": "房地产",
@@ -5774,6 +5762,18 @@
    "mf_share": -0.15,
    "active": 1.86,
    "active_share": 0.47,
+   "contrib": -0.1,
+   "rank": 94
+  },
+  {
+   "code": "801154.SI",
+   "name": "医药商业",
+   "l1": "医药生物",
+   "mf": -0.4,
+   "mf_5d": -3.02,
+   "mf_share": -0.15,
+   "active": -0.63,
+   "active_share": -0.16,
    "contrib": -0.1,
    "rank": 95
   },
