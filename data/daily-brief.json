@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:00:04.135798+08:00",
+  "generated_at": "2027-01-01T17:10:08.241747+08:00",
   "date": "2027-01-01",
   "sections": {
     "signals": {
@@ -7,8 +7,169 @@
       "note": "No recent analyst data"
     },
     "anomalies": {
-      "count": 0,
-      "top": []
+      "count": 20,
+      "top": [
+        {
+          "date": "20270101",
+          "ts_code": "688607.SH",
+          "name": "康众科技",
+          "pct_chg": 20.01,
+          "vol_ratio": 3.17,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "688229.SH",
+          "name": "博睿数据",
+          "pct_chg": 19.99,
+          "vol_ratio": 7.37,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "300302.SZ",
+          "name": "同有科技",
+          "pct_chg": 19.98,
+          "vol_ratio": 2.96,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "688692.SH",
+          "name": "达梦数据",
+          "pct_chg": 19.03,
+          "vol_ratio": 4.6,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "300115.SZ",
+          "name": "长盈精密",
+          "pct_chg": 17.1,
+          "vol_ratio": 2.76,
+          "attribution": "🚨 未归因"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "688107.SH",
+          "name": "安路科技",
+          "pct_chg": 16.48,
+          "vol_ratio": 4.15,
+          "attribution": "集成电路"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "688258.SH",
+          "name": "卓易信息",
+          "pct_chg": 12.98,
+          "vol_ratio": 2.71,
+          "attribution": "软件与IT服务板块联动(11/26只)"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "300964.SZ",
+          "name": "本川智能",
+          "pct_chg": 11.75,
+          "vol_ratio": 1.83,
+          "attribution": "🚨 未归因"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "603063.SH",
+          "name": "禾望电气",
+          "pct_chg": 10.02,
+          "vol_ratio": 1.52,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "603496.SH",
+          "name": "恒为科技",
+          "pct_chg": 10.02,
+          "vol_ratio": 3.28,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "600588.SH",
+          "name": "用友网络",
+          "pct_chg": 10.02,
+          "vol_ratio": 3.38,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "000938.SZ",
+          "name": "紫光股份",
+          "pct_chg": 10.02,
+          "vol_ratio": 2.78,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "603232.SH",
+          "name": "格尔软件",
+          "pct_chg": 9.99,
+          "vol_ratio": 8.15,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "002380.SZ",
+          "name": "科远智慧",
+          "pct_chg": 9.98,
+          "vol_ratio": 2.04,
+          "attribution": "涨停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "000980.SZ",
+          "name": "众泰汽车",
+          "pct_chg": -9.57,
+          "vol_ratio": 0.33,
+          "attribution": "跌停封板"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "688590.SH",
+          "name": "新致软件",
+          "pct_chg": 9.09,
+          "vol_ratio": 2.47,
+          "attribution": "🚨 未归因"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "688051.SH",
+          "name": "佳华科技",
+          "pct_chg": 8.87,
+          "vol_ratio": 1.93,
+          "attribution": "软件与IT服务板块联动(11/26只)"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "688083.SH",
+          "name": "中望软件",
+          "pct_chg": 8.73,
+          "vol_ratio": 3.93,
+          "attribution": "🚨 未归因"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "002708.SZ",
+          "name": "光洋股份",
+          "pct_chg": 8.66,
+          "vol_ratio": 4.02,
+          "attribution": "🚨 未归因"
+        },
+        {
+          "date": "20270101",
+          "ts_code": "603679.SH",
+          "name": "华体科技",
+          "pct_chg": 8.31,
+          "vol_ratio": 1.25,
+          "attribution": "🚨 未归因"
+        }
+      ]
     },
     "themes": {
       "available": false
@@ -18,8 +179,8 @@
     },
     "alerts": {
       "available": true,
-      "total_active": 601,
-      "recent_count": 3,
+      "total_active": 607,
+      "recent_count": 4,
       "fire": [],
       "high": []
     },
